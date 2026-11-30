@@ -65,6 +65,12 @@ Interactive Micro Simulations to help students learn Learning Sciences fundament
 
     A causal loop diagram illustrating Bjork's theory of storage and retrieval strength, showing the productive storage flywheel and the corrosive ease trap.
 
+-   **[Bjork's Storage Dynamics — Flywheel and Ease Trap (vis-network)](./bjork-storage-dynamics-vis/index.md)**
+
+    ![Bjork's Storage Dynamics — Flywheel and Ease Trap (vis-network)](./bjork-storage-dynamics-vis/bjork-storage-dynamics-vis.png)
+
+    An interactive vis-network causal loop diagram illustrating Bjork's theory of storage and retrieval strength, showing the productive Storage Flywheel (R1) and the corrosive Ease Trap (R2). Drag nodes, click for details, and pinch to zoom.
+
 -   **[The Seven Bloom Poses and When to Use Each](./bloom-poses-gallery/index.md)**
 
     ![The Seven Bloom Poses and When to Use Each](./bloom-poses-gallery/bloom-poses-gallery.png)
@@ -94,6 +100,12 @@ Interactive Micro Simulations to help students learn Learning Sciences fundament
     ![Chunking Demonstration](./chunking-demonstration/chunking-demonstration.png)
 
     An interactive demonstration showing how chunking groups items to fit working memory, comparing random vs. chunked letter recall.
+
+-   **[Causal Loop Diagram Viewer](./cld-viewer/index.md)**
+
+    ![Causal Loop Diagram Viewer](./cld-viewer/cld-viewer.png)
+
+    An interactive viewer for causal loop diagrams (CLDs) built with vis-network. Load any CLD JSON file, drag nodes, inspect details, and save adjusted positions.
 
 -   **[The Cognitive Load Budget](./cognitive-load-budget/index.md)**
 
@@ -190,6 +202,12 @@ Interactive Micro Simulations to help students learn Learning Sciences fundament
     ![Three Nested Layers of a Learning Environment](./learning-environment-nested-layers/learning-environment-nested-layers.png)
 
     A nested subgraph diagram showing the physical/digital, social, and institutional layers of a learning environment with bidirectional influence arrows.
+
+-   **[The Learning Flywheel — A Systems View](./learning-flywheel/index.md)**
+
+    ![The Learning Flywheel — A Systems View](./learning-flywheel/learning-flywheel.png)
+
+    A causal-loop analysis of how prior knowledge, integration, confidence, and multimedia design interact to create self-reinforcing learning dynamics. Includes three interactive feedback-loop diagrams and a full-system view.
 
 -   **[Parent Disciplines of Learning Sciences](./learning-sciences-confluence/index.md)**
 
