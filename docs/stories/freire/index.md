@@ -1,9 +1,9 @@
 ---
 title: "Banking vs. Dialogue - Paulo Freire and the Pedagogy of the Oppressed"
 description: "A 10-panel graphic novel about Paulo Freire, the Brazilian educator who rejected rote instruction as an act of domination — and proved that dialogue transforms both the learner and the teacher."
-image: /stories/freire/cover.png
-og:image: /stories/freire/cover.png
-twitter:image: /stories/freire/cover.png
+image: stories/freire/cover.png
+og:image: stories/freire/cover.png
+twitter:image: stories/freire/cover.png
 social:
    cards: false
 ---

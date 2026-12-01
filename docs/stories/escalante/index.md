@@ -1,8 +1,9 @@
 ---
 title: "Ganas - Jaime Escalante and the Calculus Class Nobody Expected"
 description: "A 10-panel graphic novel about Jaime Escalante, the Bolivian immigrant who taught AP Calculus to students everyone had written off — and proved that expectation is the most powerful variable in any classroom."
-og:image: /stories/escalante/cover.png
-twitter:image: /stories/escalante/cover.png
+image: stories/escalante/cover.png
+og:image: stories/escalante/cover.png
+twitter:image: stories/escalante/cover.png
 social:
   cards: false
 ---

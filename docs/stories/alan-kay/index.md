@@ -1,9 +1,9 @@
 ---
 title: "The Personal Dynamic Medium - Alan Kay and the Dynabook That Changed Everything"
 description: "An 8-panel graphic novel about Alan Kay's 1972 Dynabook vision — a notebook-sized computer for children with a library of interactive simulations — and how this unbuilt device became the conceptual blueprint for every tablet, laptop, and intelligent textbook today."
-image: /stories/alan-kay/cover.png
-og:image: /stories/alan-kay/cover.png
-twitter:image: /stories/alan-kay/cover.png
+image: stories/alan-kay/cover.png
+og:image: stories/alan-kay/cover.png
+twitter:image: stories/alan-kay/cover.png
 social:
    cards: false
 ---

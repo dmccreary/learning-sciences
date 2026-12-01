@@ -1,9 +1,9 @@
 ---
 title: "Sofia's Reckoning - The Science of Learning What You Actually Know"
 description: "A fictional 8-panel graphic novel about a university student who discovers three days before finals that re-reading is not the same as learning — and what the science of retrieval practice reveals about how memory actually works."
-image: /stories/sofia/cover.png
-og:image: /stories/sofia/cover.png
-twitter:image: /stories/sofia/cover.png
+image: stories/sofia/cover.png
+og:image: stories/sofia/cover.png
+twitter:image: stories/sofia/cover.png
 social:
    cards: false
 ---

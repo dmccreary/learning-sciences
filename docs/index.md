@@ -1,9 +1,11 @@
 ---
 title: Learning Sciences for Intelligent Textbook Design
 description: An intelligent textbook on the Seven Domains of the Learning Sciences — motivation, understanding, retention, application, expertise, measurement, and learning conditions — applied to authoring AI-augmented textbooks with Claude Agent Skills, MicroSims, pedagogical mascots, and short-form graphic novels.
-image: /img/cover.png
-og:image: /img/cover.png
-twitter:image: /img/cover.png
+image: img/cover.png
+og:image: img/cover.png
+twitter:image: img/cover.png
+social:
+  cards: false
 hide:
   - toc
 ---

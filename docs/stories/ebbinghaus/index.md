@@ -1,9 +1,9 @@
 ---
 title: "One Million Nonsense Syllables - Hermann Ebbinghaus and the Forgetting Curve"
 description: "A 12-panel graphic novel about Hermann Ebbinghaus, the German psychologist who spent years memorizing nonsense syllables to discover the exponential forgetting curve and the spacing effect."
-image: /stories/ebbinghaus/cover.png
-og:image: /stories/ebbinghaus/cover.png
-twitter:image: /stories/ebbinghaus/cover.png
+image: stories/ebbinghaus/cover.png
+og:image: stories/ebbinghaus/cover.png
+twitter:image: stories/ebbinghaus/cover.png
 social:
    cards: false
 ---

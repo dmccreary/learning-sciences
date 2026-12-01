@@ -56,13 +56,11 @@ mkdocs serve
 
 Open `http://127.0.0.1:8000/learning-sciences/` in your browser. Edits to files under `docs/` trigger a live rebuild.
 
+This book also builds with [Zensical](https://github.com/zensical/zensical), the Rust-based successor to MkDocs from the Material team (`zensical serve` / `zensical build`), from the same `mkdocs.yml`.
+
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes to the `gh-pages` branch. The workflow in this project also supports "commit, push, deploy" (CPD) as a single rhythm — commit source, push to `main`, then `gh-deploy` for the published site.
+Deployment is automatic: a push to `main` triggers the `Documentation` GitHub Actions workflow (`.github/workflows/docs.yml`), which runs `zensical build --clean` and publishes `site/` to GitHub Pages. There is no manual deploy step — `mkdocs gh-deploy` is no longer used.
 
 ### Using the Book
 

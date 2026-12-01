@@ -1,9 +1,9 @@
 ---
 title: "The Unfinished Symphony — Lev Vygotsky and the Zone of Proximal Development"
 description: "A 10-panel graphic novel about Lev Vygotsky, the Soviet psychologist who transformed understanding of learning and development — and whose ideas were suppressed for 20 years after his death at 37."
-image: /stories/vygotsky/cover.png
-og:image: /stories/vygotsky/cover.png
-twitter:image: /stories/vygotsky/cover.png
+image: stories/vygotsky/cover.png
+og:image: stories/vygotsky/cover.png
+twitter:image: stories/vygotsky/cover.png
 social:
    cards: false
 ---

@@ -1,8 +1,10 @@
 ---
 title: "A Learning Graph for Learning Sciences"
 description: "A learning graph visualization for a 221 element learning concept graph with 340 concept dependencies for the emerging field of Learning Sciences"
-image: /sims/graph-viewer/graph-viewer.png
-og:image: /sims/graph-viewer/graph-viewer.png
+image: sims/graph-viewer/graph-viewer.png
+og:image: sims/graph-viewer/graph-viewer.png
+social:
+  cards: false
 hide:
    toc
 ---

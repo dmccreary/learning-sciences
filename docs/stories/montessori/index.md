@@ -1,9 +1,9 @@
 ---
 title: "The Doctor Who Watched Children - Maria Montessori and the Prepared Environment"
 description: "A 12-panel graphic novel about Maria Montessori, Italy's first female physician, who transformed education by watching children in Rome's poorest neighborhoods and trusting what she saw."
-image: /stories/montessori/cover.png
-og:image: /stories/montessori/cover.png
-twitter:image: /stories/montessori/cover.png
+image: stories/montessori/cover.png
+og:image: stories/montessori/cover.png
+twitter:image: stories/montessori/cover.png
 social:
   cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: "Logo and the Turtle - Seymour Papert and the Art of Learning by Making"
 description: "A 12-panel graphic novel about Seymour Papert, the South African mathematician who transformed computing education by giving children a turtle to program — and proved that making things is the deepest path to understanding."
-image: /stories/papert/cover.png
-og:image: /stories/papert/cover.png
-twitter:image: /stories/papert/cover.png
+image: stories/papert/cover.png
+og:image: stories/papert/cover.png
+twitter:image: stories/papert/cover.png
 social:
   cards: false
 ---

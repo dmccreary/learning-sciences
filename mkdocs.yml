@@ -1,6 +1,5 @@
 site_name: Learning Sciences
 site_description: A interactive intelligent textbook on the emerging field of learning sciences for educators and AI researchers.
-site_url: https://learning-sciences.github.io/dmccreary
 site_author: 'Dan McCreary'
 repo_name: 'GitHub Repo'
 site_url: 'https://dmccreary.github.io/learning-sciences/'
@@ -9,8 +8,10 @@ edit_uri: 'blob/main/docs'
 
 # Files excluded from the build (MkDocs 1.6+)
 exclude_docs: |
-  img/mascot/image-prompts.md
-  img/cover-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
+  **/TODO.txt
   course-description-notes.md
 
 nav:
@@ -178,6 +179,8 @@ nav:
 # Theme Configuration
 theme:
   name: material
+  custom_dir: overrides
+  variant: classic
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
   palette:
@@ -231,8 +234,13 @@ plugins:
   # - blog                       # Blog support (optional)
 
 # Hooks
+# plugins/social_override.py (the old mkdocs-only social-preview hook) has
+# been replaced by overrides/main.html, which works on both MkDocs and
+# Zensical (hooks: is MkDocs-only). The one hook kept is a MkDocs-only guard
+# that warns if this book -- built and deployed with Zensical -- is previewed
+# with `mkdocs serve` instead of `zensical serve`.
 hooks:
-  - plugins/social_override.py   # Override image / og:image / twitter:image via page front-matter
+  - hooks/mkdocs_serve_warning.py
 
 # Markdown Extensions
 markdown_extensions:

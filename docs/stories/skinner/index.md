@@ -1,9 +1,9 @@
 ---
 title: "The Teaching Machine - B. F. Skinner and the Idea That Would Not Die"
 description: "An 8-panel graphic novel about B. F. Skinner's 1954 teaching machine — how a Harvard psychologist's visit to his daughter's classroom launched the precursor to every intelligent textbook, adaptive quiz, and spaced-repetition system today."
-image: /stories/skinner/cover.png
-og:image: /stories/skinner/cover.png
-twitter:image: /stories/skinner/cover.png
+image: stories/skinner/cover.png
+og:image: stories/skinner/cover.png
+twitter:image: stories/skinner/cover.png
 social:
   cards: false
 ---
