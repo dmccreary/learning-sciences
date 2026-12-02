@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/learning-sciences/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Flearning--sciences-blue?logo=github)](https://github.com/dmccreary/learning-sciences)
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -46,6 +47,7 @@ cd learning-sciences
 pip install mkdocs mkdocs-material
 pip install "mkdocs-material[imaging]"   # for social cards
 pip install mkdocs-glightbox
+pip install zensical                     # also builds with Zensical, the Rust-based successor to MkDocs
 ```
 
 ### Serve Locally
@@ -136,6 +138,7 @@ See [docs/license.md](docs/license.md) for the full text.
 
 - The **Seven Domains** organizing framework is drawn from [Olorunfemi (Odunayo) Omotayo's synthesis of the learning sciences](https://www.linkedin.com/posts/olorunfemi-omotayo-759a54142_learning-teachersacademyafrica-learningsciences-share-7450725094554767360-A_nu).
 - [**MkDocs**](https://www.mkdocs.org/) and [**Material for MkDocs**](https://squidfunk.github.io/mkdocs-material/) — the documentation stack.
+- [**Zensical**](https://zensical.org) — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with.
 - [**p5.js**](https://p5js.org/) — creative-coding library powering most MicroSims.
 - [**vis-network**](https://visjs.org/) — the graph-viewer.
 - [**Mermaid**](https://mermaid.js.org/) — causal loop and architecture diagrams.
