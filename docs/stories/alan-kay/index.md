@@ -180,3 +180,7 @@ Every MicroSim in this textbook is a direct descendant of the library of interac
 3. [Wikipedia: Xerox Alto](https://en.wikipedia.org/wiki/Xerox_Alto) - The Xerox Alto computer, the first workstation with a graphical user interface, built at PARC in the 1970s
 4. [Britannica: Alan Kay](https://www.britannica.com/biography/Alan-Kay) - Britannica overview of Alan Kay's life, contributions, and influence on personal computing
 5. [TED: Alan Kay — A Powerful Idea About Ideas](https://www.ted.com/talks/alan_kay_a_powerful_idea_about_ideas) - Alan Kay's TED talk on powerful ideas, computers as a medium for thought, and the unfinished Dynabook vision
+
+## Video
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BNmPQQwE50U?si=Y2Gzwoh35Zr__AQ7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
