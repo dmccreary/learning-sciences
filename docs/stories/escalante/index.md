@@ -16,6 +16,8 @@ social:
 
 ## Cover
 
+![Jaime Escalante — Cover](./cover.png)
+
 **Image Prompt — Cover**
 
 Wide landscape panel. Jaime Escalante stands at a blackboard completely covered in calculus equations — derivatives, integrals, limit notation — arms flung wide open toward the viewer as if welcoming them into the room. Chalk dust hangs in the warm amber air around him. He is a stocky, expressive man in his forties with dark hair, his tie loosened at the collar, an enormous grin on his face. In the foreground, a row of six Latinx teenagers sit at battered wooden desks, heads tilted up toward the board with expressions ranging from determined to awestruck. Late-afternoon East LA sunlight pours through tall institutional windows, casting long golden rectangles across the linoleum floor. The title "GANAS" appears in large, bold block letters at the top of the image. Below it, in smaller type: "Jaime Escalante and the Calculus Class Nobody Expected." Contemporary realist illustration style. 1980s Los Angeles setting. Generate the image immediately without asking clarifying questions.
@@ -23,6 +25,8 @@ Wide landscape panel. Jaime Escalante stands at a blackboard completely covered 
 ---
 
 ## Panel 1 — La Paz, Bolivia, 1950s
+
+![Jaime Escalante — Panel 1 of 10](./panel-01.png)
 
 **Image Prompt — Panel 1 of 10**
 
@@ -34,6 +38,8 @@ In La Paz in the 1950s, Jaime Escalante had already found his method: theater, h
 
 ## Panel 2 — Los Angeles, 1963
 
+![Jaime Escalante — Panel 2 of 10](./panel-02.png)
+
 **Image Prompt — Panel 2 of 10**
 
 Exterior and interior split panel. Left half: a night street scene in Los Angeles, 1963 — a Van de Kamp's restaurant with its distinctive windmill sign, 1960s cars parked outside under a smoggy amber sky. Right half: interior of the same restaurant, Jaime Escalante in a busboy's uniform clearing dishes from a table, tired but watchful, a city bus schedule folded in the breast pocket of his jacket. He is 33, stocky, dark-haired, wearing the same expression of barely contained energy even at the end of a long shift. A transistor radio on the counter plays quietly. The scene is realistic and unglamorous — this is work, not romance. Same character appearance as Panel 1. Panel 2 of 10. Contemporary realist style, late-night amber and neon palette. Generate the image immediately without asking clarifying questions.
@@ -43,6 +49,8 @@ In 1963, Jaime Escalante arrived in Los Angeles at the age of 33 with his wife, 
 ---
 
 ## Panel 3 — The Credential Grind, Late 1960s
+
+![Jaime Escalante — Panel 3 of 10](./panel-03.png)
 
 **Image Prompt — Panel 3 of 10**
 
@@ -54,6 +62,8 @@ To teach in California, Escalante needed a U.S. bachelor's degree — which mean
 
 ## Panel 4 — Garfield High, 1974
 
+![Jaime Escalante — Panel 4 of 10](./panel-04.png)
+
 **Image Prompt — Panel 4 of 10**
 
 Exterior and interior, Garfield High School in East Los Angeles, 1974. Exterior: a wide shot of the school building — a large, aging urban campus with chain-link fencing, graffiti on a nearby wall, and a crowded bus stop out front. Students in 1970s clothes mill around the entrance. Interior inset: a hallway scene, teachers looking exhausted, a bulletin board with a few torn notices, lockers dented and tagged. Jaime Escalante — now 44, same face and build as previous panels, wearing a slightly nicer tie — walks down the hallway carrying a cardboard box of teaching materials, looking around with sharp, evaluating eyes, taking in the chaos without flinching. The school feels underfunded and under stress; accreditation-warning notices are visible on an administrative bulletin board in the background. Panel 4 of 10. Contemporary realist style. 1970s palette — muted greens, tans, worn linoleum. Generate the image immediately without asking clarifying questions.
@@ -63,6 +73,8 @@ Garfield High in 1974 was a school under siege from the outside and from within.
 ---
 
 ## Panel 5 — The Decision, 1978
+
+![Jaime Escalante — Panel 5 of 10](./panel-05.png)
 
 **Image Prompt — Panel 5 of 10**
 
@@ -74,6 +86,8 @@ In 1978, Escalante walked into the administration with a proposal to teach Advan
 
 ## Panel 6 — Building the Program, 1979–1981
 
+![Jaime Escalante — Panel 6 of 10](./panel-06.png)
+
 **Image Prompt — Panel 6 of 10**
 
 Interior, a Garfield High classroom at three different times of day shown as a triptych. Left third: early morning, 7 a.m. — classroom lights on, four students already at their desks with coffee cups, Escalante writing on the blackboard, still wearing his coat. Center third: midday, students eating lunch at their desks while solving problem sets, Escalante circulating with a red pen. Right third: late afternoon, classroom windows dark, six students still working, Escalante sitting on the edge of his desk telling a story that makes two students laugh mid-problem. In each frame he is the same stocky, expressive figure from Panels 1–5. Chalkboards behind him are covered in calculus notation — limits, derivatives, the epsilon-delta definition. The word "GANAS" is written in large letters in the corner of the main blackboard. Panel 6 of 10. Contemporary realist style, warm classroom light. Generate the image immediately without asking clarifying questions.
@@ -83,6 +97,8 @@ The students who signed on quickly discovered that this class had its own ecosys
 ---
 
 ## Panel 7 — Spring 1982
+
+![Jaime Escalante — Panel 7 of 10](./panel-07.png)
 
 **Image Prompt — Panel 7 of 10**
 
@@ -94,6 +110,8 @@ On a May morning in 1982, eighteen students from Garfield High sat the AP Calcul
 
 ## Panel 8 — The Accusation
 
+![Jaime Escalante — Panel 8 of 10](./panel-08.png)
+
 **Image Prompt — Panel 8 of 10**
 
 Interior, Garfield High classroom, summer 1982. The scene is emotionally tense. On one side of the room, three students stand holding opened official letters, one young woman with tears on her face, another student's jaw set in anger. On the other side, Jaime Escalante — same face and build as Panels 1–7, sleeves rolled up — stands facing them with one hand raised in a gesture that says *wait* and *listen*. His expression is fierce and calm at the same time: not minimizing what just happened, but already pointing past it. On the chalkboard behind him, someone has written in large letters: "ETS — Accusation of Cheating." Escalante has drawn a line through "Accusation" and written beneath it: "OPPORTUNITY." Morning light, harsh and unforgiving. Panel 8 of 10. Contemporary realist style. Generate the image immediately without asking clarifying questions.
@@ -104,6 +122,8 @@ The letters from ETS were careful in language and devastating in effect: the sco
 
 ## Panel 9 — The Retake
 
+![Jaime Escalante — Panel 9 of 10](./panel-09.png)
+
 **Image Prompt — Panel 9 of 10**
 
 Interior, a different testing room, August 1982 — a more formal, institutional setting than Garfield's classroom, with neutral walls, bright overhead fluorescent lights, and an unfamiliar proctor who watches the students from behind a desk at the front. Fourteen students sit the examination again. The mood is different from Panel 7 — these students carry something heavier: the full knowledge of what they are being asked to prove and to whom. Close-up on one student's face: eyes level, hand moving steadily on the page, expression completely composed. On the wall outside the testing room (shown in a small exterior inset), Escalante waits on a hallway bench alone, tie knotted for once, hands folded, looking at the floor. Panel 9 of 10. Contemporary realist style, fluorescent institutional light. Generate the image immediately without asking clarifying questions.
@@ -113,6 +133,8 @@ Fourteen of the eighteen original students agreed to retake the examination. The
 ---
 
 ## Panel 10 — Legacy
+
+![Jaime Escalante — Panel 10 of 10](./panel-10.png)
 
 **Image Prompt — Panel 10 of 10**
 
