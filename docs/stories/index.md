@@ -1,6 +1,8 @@
 ---
 title: Stories - Learning Sciences for Intelligent Textbook Design
 description: Short-form graphic novels connecting the history of learning sciences to the real people who shaped it.
+hide:
+    toc
 ---
 
 # Stories
