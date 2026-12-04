@@ -31,10 +31,10 @@ Lev Vygotsky lived thirty-seven years. In that time, he rewrote the foundations 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.) I am about to ask you to generate a series of images for a graphic novel. Please make the images have a consistent style and consistent characters. Do not ask any clarifying questions. Just generate the image immediately when asked.
 
-Please generate a 16:9 image in early Soviet constructivist style (1920s–30s) — bold diagonal compositions, high-contrast red and black with cream/off-white paper tones, strong geometric shapes, woodblock print aesthetic — depicting panel 1 of 10. The scene is set in Orsha, Belarusian Russia, around 1906. A boy of about ten, young Lev Vygotsky, sits cross-legged on the floor of a well-furnished study, surrounded by towering bookshelves reaching to the ceiling, completely absorbed in an open book. The room glows warmly with lamplight against stark exterior darkness. His father — a tall, bearded man in a bank manager's dark coat — stands by the door watching his son with quiet pride. A handwritten sign on the wall reads "Orsha Public Library" (in Russian), a project the father built. Specific visual details: (1) the boy's small face lit from below by the open book, dark-rimmed glasses slightly too large for his face, (2) floor-to-ceiling bookshelves filled with Russian, Hebrew, and German titles, (3) the father's proud, tender expression at the doorway, (4) a menorah on the mantelpiece suggesting a Jewish household, (5) snow visible through the window, and (6) a bold red diagonal band in the composition corner bearing no text — purely constructivist decoration. Color palette: deep red, black, warm cream. Emotional tone: intellectual abundance, a mind catching fire. Generate the image immediately without asking clarifying questions.
+Please generate a 16:9 image in early Soviet constructivist style (1920s–30s) — bold diagonal compositions, high-contrast red and black with cream/off-white paper tones, strong geometric shapes, woodblock print aesthetic — depicting panel 1 of 10. The scene is set in Gomel, Belarusian Russia, around 1906. A boy of about ten, young Lev Vygotsky, sits cross-legged on the floor of a well-furnished study, surrounded by towering bookshelves reaching to the ceiling, completely absorbed in an open book. The room glows warmly with lamplight against stark exterior darkness. His father — a tall, bearded man in a bank manager's dark coat — stands by the door watching his son with quiet pride. A handwritten sign on the wall reads "Gomel Public Library" (in Russian: "Гомельская Публичная Библиотека"), a project the father helped found. Specific visual details: (1) the boy's small face lit from below by the open book, dark-rimmed glasses slightly too large for his face, (2) floor-to-ceiling bookshelves filled with Russian, Hebrew, and German titles, (3) the father's proud, tender expression at the doorway, (4) a menorah on the mantelpiece suggesting a Jewish household, (5) snow visible through the window, and (6) a bold red diagonal band in the composition corner bearing no text — purely constructivist decoration. Color palette: deep red, black, warm cream. Emotional tone: intellectual abundance, a mind catching fire. Generate the image immediately without asking clarifying questions.
 </details>
 
-In 1896, Lev Semyonovich Vygotsky was born into a Jewish intellectual household in Orsha, in what is now Belarus — the second of eight children, raised among books, debate, and the quiet conviction that learning was the highest human pursuit. His father, a bank manager, built Orsha's first public library. Young Lev devoured everything on its shelves: Russian literature, German philosophy, Hebrew texts, Shakespeare. By the time he was a teenager, he had read Hegel, Spinoza, and Dostoevsky, and was leading informal seminars for his siblings using the Socratic method. The hunger was already evident: not just to know things, but to understand how people came to know them.
+In 1896, Lev Semyonovich Vygotsky was born into a Jewish intellectual household in Orsha, in what is now Belarus — the second of eight children, raised in the city of Gomel among books, debate, and the quiet conviction that learning was the highest human pursuit. His father, a bank manager, helped found a public library there. Young Lev devoured everything on its shelves: Russian literature, German philosophy, Hebrew texts, Shakespeare. By the time he was a teenager, he had read Hegel, Spinoza, and Dostoevsky, and was leading informal seminars for his siblings using the Socratic method. The hunger was already evident: not just to know things, but to understand how people came to know them.
 
 ## Panel 2: Two Universities at Once
 
@@ -106,7 +106,7 @@ Lev Vygotsky died on June 11, 1934, in a Moscow hospital. He was thirty-seven ye
 (This is Panel 09. Do not include the panel number in the image.) Please generate a 16:9 image in early Soviet constructivist style — bold diagonal compositions, red and black with cream/off-white, strong geometric shapes, woodblock print aesthetic — depicting panel 9 of 10. Make the characters and style consistent with the prior panel. The scene is two places and two times — a diptych with a diagonal divide. Left side, Moscow 1956: Luria, now older and gray-haired but unmistakably the same compact, curly man, stands in a dusty apartment carefully lifting a manuscript from a cardboard box, his expression one of relief mixed with grief. The title "Мышление и речь" is visible on the top sheet. Other colleagues are present, also older, also careful. Right side, Cambridge Massachusetts 1962: a book lies on a desk in a clean American university office — the MIT Press edition of "Thought and Language" in English, a bright blue cover, the translator's notes visible. An American academic holds the book open, expression alert and fascinated. Through the window, a familiar Massachusetts autumn — colored leaves, brick buildings — a world away from Moscow. Specific visual details: (1) Luria's older face and careful, reverent handling of the manuscript, (2) the dusty cardboard boxes of preserved manuscripts, (3) the MIT Press English edition on the right side, (4) the American academic's expression of engaged discovery, (5) the autumn New England view through the right window, (6) a diagonal of warm golden light splitting the two panels — the thaw. Color palette: the left side in muted tones suggesting dust and time; the right in slightly warmer cream and amber, suggesting new light. Emotional tone: redemption deferred but finally arrived. Generate the image immediately without asking clarifying questions.
 </details>
 
-After Stalin died in 1953, the Soviet Union entered the cultural "thaw." In 1956, Vygotsky's ban was lifted. Luria and Leontiev retrieved the manuscripts from Rosa's apartment and began the work of editing and publishing. *Thought and Language* appeared in Russian in 1956, twenty-two years after it was written. In 1962, MIT Press published the English translation — and the reaction in Western educational psychology was immediate. Here was a theory of learning that was simultaneously more social, more dynamic, and more practically useful than anything Piaget or Skinner had offered. American and European researchers read it in a single sitting, and then read it again. The ideas had survived.
+After Stalin died in 1953, the Soviet Union entered the cultural "thaw." In 1956, Vygotsky's ban was lifted. Luria and Leontiev retrieved the manuscripts from Rosa's apartment and began the work of editing and publishing. *Thought and Language*, first published in 1934, months after his death, was republished in Russian in 1956. In 1962, MIT Press published a partial English translation — and the reaction in Western educational psychology was immediate. Here was a theory of learning that was simultaneously more social, more dynamic, and more practically useful than anything Piaget or Skinner had offered. American and European researchers read it in a single sitting, and then read it again. The ideas had survived.
 
 ## Panel 10: The Zone Lives On
 
@@ -126,6 +126,48 @@ Vygotsky did not live to see his ideas applied, extended, or vindicated. He wrot
 | Working under Soviet surveillance with restricted academic freedom | Framed social learning as compatible with Marxist materialism while pursuing his own ideas with full rigor | Ideas can survive hostile institutional environments if they are documented thoroughly |
 | Died before finishing his major works | Dictated and wrote at extraordinary pace in his final years, prioritizing the most essential ideas | Urgency produces clarity — the ZPD concept is among the most precisely defined ideas in educational psychology |
 | His work was suppressed for two decades | Colleagues preserved manuscripts; the ideas were too good to disappear | Good ideas find their time — but only if someone writes them down |
+
+### Learning on Your Own Is Still Social
+
+If learning is social, what happens when you study alone? Here, "social" describes where a thinking skill comes from, not how many people are in the room. A skill shows up first *between* people and later *inside* one person:
+
+1. A tutor asks, "What do you expect to happen if you double this?"
+2. You answer, with some help.
+3. Next time, you ask yourself that question.
+4. Eventually, predicting before acting is how you think.
+
+That private voice is *inner speech* — the talk in your head that walks you through a problem.
+
+#### How an Interactive Textbook Joins the Conversation
+
+For a solo learner, a useful working word for "social" is *interaction* — an exchange where what you do changes what happens next. A wall of text carries its author's thinking to you, but it is a monologue: it can't tell that you're lost. An interactive intelligent textbook can supply some of the other half of the conversation.
+
+| A good tutor… | The textbook can… |
+|---|---|
+| Finds out what you know | Ask short quiz and recall questions |
+| Picks a step slightly beyond that | Use a learning graph (a map of which concepts depend on which) to suggest what's next |
+| Gives enough help, and no more | Show worked examples and reveal hints one at a time |
+| Watches you try and responds | Offer MicroSims that ask for a prediction and give feedback |
+| Models good questions | Have a learning mascot prompt you: "Retrieve, don't re-read." |
+| Replies to your explanation | Provide an AI tutor you can explain ideas back to |
+| Steps back | Fade the help as you succeed, which is called *scaffolding* |
+
+The tasks you can do with this kind of help, but not yet alone, sit in your Zone of Proximal Development.
+
+#### Not Every Click Counts
+
+Two questions separate a learning partner from a page with moving parts:
+
+- **Does it respond to what this learner does?**
+- **Does its help shrink as the learner improves?**
+
+A slider that redraws a picture but never asks or answers anything is interactive, but not much of a partner. Adapting to a learner also means recording their responses, which a plain static website doesn't do on its own.
+
+#### Where the Comparison Stops
+
+Software isn't a person. Vygotsky wrote about people, so applying his idea to a textbook stretches it beyond what he studied. Treat "interactive textbooks create a form of social interaction" as a design hypothesis worth testing with real learners, and keep explaining new ideas to other people when you can.
+
+**Try it:** Without scrolling up, explain the Zone of Proximal Development out loud. Then pick one interactive feature you've used and judge it with the two questions above. What would you need to see to believe it helped you learn?
 
 ---
 
