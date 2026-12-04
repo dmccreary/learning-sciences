@@ -9,3 +9,12 @@ A static scan of this repo's `docs/sims/` MicroSims found **1 sim(s)** using p5.
     - `bloom-poses-gallery.js` uses `preload()`, which p5.js v2 removed entirely — move the loading calls into `async function setup()` and `await` each `load*()` call before `createCanvas()`.
 
 Reference: [p5.js Teachers' Guide to v2 transition](https://p5js.org/tutorials/v2_transition/)
+
+## Vygotsky Story: Open Items (2026-12-04)
+
+File: `docs/stories/vygotsky/index.md`
+
+- [ ] **Regenerate the Panel 1 image** (`panel-01.png`) — the painted sign still reads "Orsha Public Library" in Russian. Use the updated Panel 1 image prompt, which says Gomel.
+- [ ] **Soften "most durable findings"** (Epilogue, first paragraph) — the social origin of thought is better described as one of the most influential *ideas*; it is a theory that is hard to test directly.
+- [ ] **Verify "died before finishing his masterwork"** (Prologue, and the "Died before finishing his major works" row in the Epilogue table) — *Thought and Language* was published in 1934, and it is not yet confirmed whether the book was complete at his death.
+- [ ] **Fix reference 3** — the "Wikipedia: Thought and Language" link redirects to the Lev Vygotsky biography, not an article about the book. Replace or remove it.
