@@ -152,12 +152,14 @@ nav:
   # Appendices
   - Appendices:
       - A. Cognitive Theory of Multimedia Learning: appendices/ctml.md
+      - B. LED Project Boxes: appendices/led-project-boxes.md
 
   # Stories
   - Stories:
       - Overview: stories/index.md
       - Story Ideas: stories/story-ideas.md
       - Hermann Ebbinghaus: stories/ebbinghaus/index.md
+      - Friedrich Froebel: stories/froebel/index.md
       - Maria Montessori: stories/montessori/index.md
       - Lev Vygotsky: stories/vygotsky/index.md
       - B. F. Skinner: stories/skinner/index.md

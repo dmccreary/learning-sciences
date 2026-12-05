@@ -29,6 +29,11 @@ Browse the [Story Ideas](story-ideas.md) page for the full list of planned stori
     ![Hermann Ebbinghaus](./ebbinghaus/cover.png)
     Hermann Ebbinghaus memorized thousands of meaningless syllable lists — and tested himself days, weeks, and months later — to discover the exponential forgetting curve and the spacing effect that underlies every spaced-repetition system today.
 
+- **[The Gardener of Children](./froebel/index.md)**
+
+    ![Friedrich Froebel](./froebel/cover.png)
+    Friedrich Froebel invented the kindergarten and the wooden building blocks he called Gifts, on the conviction that play is serious learning. Prussia banned his kindergartens by mistake, but the blocks travelled — all the way to a nine-year-old Frank Lloyd Wright.
+
 - **[The Unfinished Symphony](./vygotsky/index.md)**
 
     ![Lev Vygotsky](./vygotsky/cover.png)
